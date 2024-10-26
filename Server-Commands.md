@@ -1,5 +1,3 @@
-# Server Commands
-
 Here is a list of commands you can use on the server.
 
 ## Teams & Claims
