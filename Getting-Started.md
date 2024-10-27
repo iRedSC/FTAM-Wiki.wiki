@@ -16,7 +16,7 @@ Quests are a quick and easy way to earn some cash. Run `/quests` and find some t
 
 You can use `/rtp` to teleport to a random spot on the map. You want your base to be hidden ideally, because you can be raided if your base is found. Deep underground is always a safe bet.
 
-Once you find a spot, you can place down your Protection Block. This acts as a claim and will prevent people from being able to break your stuff. Keep in mind you can still be raided through explosives.
+Once you find a spot, you can place down your [Protection Block](https://github.com/iRedSC/FTAM-Wiki/wiki/Bases-&-Claims#protection-block). This acts as a claim and will prevent people from being able to break your stuff. Keep in mind you can still be raided through explosives.
 
 ### 5. Automate
 
