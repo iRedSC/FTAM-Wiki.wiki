@@ -24,4 +24,4 @@ Set up some simple automation using the machines you got from your kit. FTAM has
 
 ### 6. Gather scraps to make Guns
 
-If you want to make guns to fight in pvp zone, you need to make Gunmetal Ingots. A key ingredient to make those is scrap. Scrap can be found in the PVP Zone - either by killing the zombies there, opening Scrap Barrels, or from Envoy Crates.
+If you want to make guns to fight in pvp zone, you need to make [Gunmetal Ingot](https://github.com/iRedSC/FTAM-Wiki/wiki/Items-&-Blocks#gunmetal-ingot). A key ingredient to make those is [Metal Scrap](https://github.com/iRedSC/FTAM-Wiki/wiki/Items-&-Blocks#metal-scrap). Metal Scrap can be found in the [PVP Zone](https://github.com/iRedSC/FTAM-Wiki/wiki/PVP#pvp-zone) - either by killing the zombies there, opening [Scrap Barrels](https://github.com/iRedSC/FTAM-Wiki/wiki/Items-&-Blocks#scrap-barrels), or from Envoy Crates.
