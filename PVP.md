@@ -4,6 +4,8 @@ FTAM has a heavy focus on pvp in the pvp zone, where you can get rewards for var
 
 The PVP Zone is a protected area with a custom map that hosts a variety of events, you cannot edit the terrain, and some commands/actions are restricted (ex. jetpacks are disabled).
 
+You can go to the PVP Zone by running `/warp pvp`
+
 ## Events & Rewards
 
 There are a few events that give good rewards and incentivize PVP:
