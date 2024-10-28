@@ -1,6 +1,6 @@
 Website 🌐 [https://reforgednetwork.com/](https://reforgednetwork.com/)
 
-Store 🛒 [https://store.reforgednetwork.com/](https://store.reforgednetwork.com/)
+Store 🛒 [https://reforgednetwork.buycraft.net/](https://reforgednetwork.buycraft.net/)
 
 Discord 💬 [https://discord.gg/reforgedmc](https://discord.gg/reforgedmc)
 
