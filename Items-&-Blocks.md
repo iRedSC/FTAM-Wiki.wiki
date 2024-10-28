@@ -17,7 +17,7 @@ Scrap Barrels are blocks that can be found in the [PVP Zone](https://github.com/
 
 ![Opening Scrap Barrel](https://github.com/iRedSC/FTAM-Wiki/blob/main/ftam_assets/opening_scrap_barrel.png?raw=true)
 
-## Recycler [todo]
+## Recycler
 
 The Recycler is a block found at spawn in the workstations and can be used to recycle the loot found in the Scrap Barrels.
 
