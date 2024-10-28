@@ -9,3 +9,10 @@ Scrap is used to make Gunmetal Ingots, and is found exclusively in the [PVP Zone
 ## Scrap Barrels
 
 Scrap Barrels are blocks that can be found in the [PVP Zone](https://github.com/iRedSC/FTAM-Wiki/wiki/PVP#pvp-zone). They give various items which can be placed in a Recycler and be recycled for scrap.
+
+### Recycler [todo]
+
+The Recycler is a block found at spawn in the workstations and can be used to recycle the loot found in the Scrap Barrels.
+
+This is a list of items that can be recycled:
+ - [todo]
